@@ -3,19 +3,21 @@ FROM node:22-alpine AS builder
 
 WORKDIR /app
 COPY package*.json ./
-RUN npm install
+RUN npm ci
 COPY . .
 RUN npm run build
 
-# Stage 2: Serve with NGINX
-FROM nginx:alpine
+# Stage 2: Serve the static build with Apache HTTP Server
+FROM httpd:2.4-alpine
 
-# Copy built files
-COPY --from=builder /app/dist /usr/share/nginx/html
+COPY --from=builder /app/dist/ /usr/local/apache2/htdocs/
+COPY apache-portfolio.conf /usr/local/apache2/conf/extra/portfolio.conf
 
-# Replace NGINX default config to listen on port 8080
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+RUN sed -i 's/^Listen 80$/Listen 8080/' /usr/local/apache2/conf/httpd.conf \
+    && printf '\nInclude conf/extra/portfolio.conf\n' >> /usr/local/apache2/conf/httpd.conf \
+    && chown -R www-data:www-data /usr/local/apache2/logs
 
+USER www-data
 EXPOSE 8080
 
-CMD ["nginx", "-g", "daemon off;"]
+CMD ["httpd-foreground"]

@@ -21,13 +21,13 @@
           },
           "dates": {
             "start": "Feb 2026",
-            "end": "Present"
+            "end": "Nov 2026"
           },
           "locales": {
             "en": {
               "title": "**DevOps Engineer**",
               "info": "WebReinvent Technologies Pvt Ltd.",
-              "text": "Operate a production eCommerce platform running 25+ microservices on Kubernetes. Build reliable GitOps releases with **FluxCD** and Helm, maintain GitLab CI/CD pipelines, and troubleshoot web application deployments using logs, metrics, CRDs, and cluster diagnostics. Improve workload performance through resource tuning and apply **DevSecOps and Kubernetes security practices**, including least-privilege RBAC, AWS IAM access controls, NetworkPolicies, and secure secrets management.",
+              "text": "Supported a production eCommerce platform running 25+ microservices on Kubernetes. Built GitOps releases with **FluxCD** and Helm, maintained GitLab CI/CD pipelines, and troubleshot web application deployments using logs, metrics, CRDs, and cluster diagnostics. Tuned workload resources and applied **DevSecOps and Kubernetes security practices**, including least-privilege RBAC, AWS IAM access controls, NetworkPolicies, and secure secrets management. Developed Helm-based SAML and LDAP authentication integrations and supported production releases and incident remediation with engineering teams.",
               "tags": [
                 "AWS",
                 "Kubernetes",

@@ -61,6 +61,19 @@
           }
         },
         {
+          "value": "Open to DevOps, SRE & Platform roles",
+          "links": [
+            {
+              "href": "mailto:pradeepyadav.infra@gmail.com?subject=DevOps%20%2F%20SRE%20%2F%20Platform%20Engineering%20opportunity"
+            }
+          ],
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-briefcase",
+            "faColors": { "bg": null, "fill": null }
+          }
+        },
+        {
           "value": "Instagram",
           "links": [
             { "href": "https://www.instagram.com/pradeepyadav_01/" }
@@ -80,7 +93,7 @@
       "component": "ArticleInfoBlock",
       "config": {},
       "locales": {
-        "en": { "title": "**My Professional trajectory** & Ambitions" }
+        "en": { "title": "Production **DevOps & SRE** Experience" }
       },
 
       "items": [
@@ -92,7 +105,7 @@
           },
           "locales": {
             "en": {
-              "text": "<p>I’m a <b>DevOps & SRE Engineer</b> with 3+ years of experience across <b>AWS, GCP, Kubernetes, Terraform, CI/CD, GitOps, DevSecOps, and production operations</b>. I support cloud-native platforms, automate deployments, and improve reliability, observability, and infrastructure security.</p><p>I have hands-on experience operating 25+ microservices on Kubernetes, working with <b>EKS, Helm, Istio, Prometheus, Grafana, OpenTelemetry, Argo CD, FluxCD, and GitLab CI/CD</b>. I also build cost-conscious infrastructure and automate operational workflows with Python and Bash.</p><p>I have good working knowledge of <b>Claude, Gemini, and Codex</b>, agentic AI workflows, and a growing understanding of LLMOps.</p>"
+              "text": "<p>I’m a <b>production-focused DevOps and SRE engineer with 3+ years of experience</b>, open to DevOps Engineer, SRE, and Platform Engineer opportunities.</p><ul><li>Hands-on across <b>AWS, GCP, Kubernetes, Terraform, CI/CD, GitOps, DevSecOps, and Linux production operations</b>.</li><li>Supported a production eCommerce platform with <b>25+ Kubernetes microservices</b>, using EKS, Helm, Istio, Prometheus, Grafana, OpenTelemetry, Argo CD, FluxCD, and GitLab CI/CD.</li><li>Focused on reliable releases, security controls, observability, and <b>FinOps</b> through workload right-sizing, autoscaling, and Kubecost visibility; automate operations with Python and Bash.</li><li>Developed internal DevOps and agentic AI solutions, using <b>MCP and tool-calling workflows</b>.</li><li><b>Regularly use Claude, Gemini, and Codex in staging and production DevOps workflows</b>, including outage and incident investigation. Apply AI-assisted analysis to operational troubleshooting, and continue building LLMOps and AIOps expertise.</li></ul>"
             }
           }
         }

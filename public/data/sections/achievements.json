@@ -60,7 +60,7 @@
         {
           "dates": { "start": "2026", "end": null },
           "links": [],
-          "locales": { "en": { "title": "Operating 25+ Production Microservices", "info": "WebReinvent Technologies", "text": "Support a Kubernetes-based eCommerce platform with GitOps delivery, incident troubleshooting, security controls, and workload optimization.", "tags": ["Kubernetes", "Production", "GitOps", "SRE"] } }
+          "locales": { "en": { "title": "Supported 25+ Production Microservices", "info": "WebReinvent Technologies", "text": "Supported a Kubernetes-based eCommerce platform with GitOps delivery, incident troubleshooting, security controls, and workload optimization.", "tags": ["Kubernetes", "Production", "GitOps", "SRE"] } }
         },
         {
           "dates": { "start": "2025", "end": null },

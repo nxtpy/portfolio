@@ -121,7 +121,7 @@
       "id": "systems",
       "component": "ArticleList",
       "config": {},
-      "locales": { "en": { "title": "Systems & Agentic AI" } },
+      "locales": { "en": { "title": "Systems, AIOps & Agentic AI" } },
       "items": [
         {
           "icon": { "img": null, "fa": "fa-brands fa-linux", "faColors": { "bg": "#FCC624", "fill": "#111" } },
@@ -139,7 +139,7 @@
           "icon": { "img": null, "fa": "fa-solid fa-brain", "faColors": { "bg": "#7B61FF", "fill": "#EEE" } },
           "value": 65,
           "dates": { "start": "2025" },
-          "locales": { "en": { "title": "Agentic AI & LLMOps", "info": "Working knowledge of Claude, Gemini, and Codex fundamentals, with hands-on agentic AI and basic LLMOps experience" } }
+          "locales": { "en": { "title": "AIOps, Agentic AI & LLMOps", "info": "Foundational AIOps use cases in telemetry analysis and alert triage; working knowledge of Claude, Gemini, and Codex, agentic AI workflows, and introductory LLMOps" } }
         }
       ]
     },

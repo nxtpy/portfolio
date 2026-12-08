@@ -21,7 +21,7 @@ function ArticleResume({ data }) {
                     <div>
                         <h4 className={`resume-card-title`}>{resume.title || `Resume PDF`}</h4>
                         <p className={`resume-card-description`}>
-                            View my latest resume online or download the PDF for later.
+                            {resume.text}
                         </p>
                     </div>
                 </div>

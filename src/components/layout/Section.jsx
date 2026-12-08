@@ -1,5 +1,5 @@
 import "./Section.scss"
-import React, {useEffect, useState} from 'react'
+import React, {lazy, Suspense, useEffect, useState} from 'react'
 import {useGlobalState} from "/src/providers/GlobalStateProvider.jsx"
 import Box from "/src/components/wrappers/Box.jsx"
 import BorderWrap from "/src/components/wrappers/BorderWrap.jsx"
@@ -7,22 +7,14 @@ import Scrollable from "/src/components/capabilities/Scrollable.jsx"
 import {useLanguage} from "/src/providers/LanguageProvider.jsx"
 import {useUtils} from "/src/helpers/utils.js"
 
-import ArticleCards from "/src/components/articles/ArticleCards.jsx"
-import ArticleContactForm from "/src/components/articles/ArticleContactForm.jsx"
 import ArticleGrid from "/src/components/articles/ArticleGrid.jsx"
 import ArticleInfoBlock from "/src/components/articles/ArticleInfoBlock.jsx"
-import ArticleList from "/src/components/articles/ArticleList.jsx"
-import ArticlePortfolio from "/src/components/articles/ArticlePortfolio.jsx"
-import ArticleResume from "/src/components/articles/ArticleResume.jsx"
-import ArticleServices from "/src/components/articles/ArticleServices.jsx"
-import ArticleTestimonials from "/src/components/articles/ArticleTestimonials.jsx"
-import ArticleThread from "/src/components/articles/ArticleThread.jsx"
-import ArticleTimeline from "/src/components/articles/ArticleTimeline.jsx"
 import FullScreenToggleButton from "/src/components/widgets/FullScreenToggleButton"
 import {useData} from "/src/providers/DataProvider.jsx"
 import FaIcon from "/src/components/generic/FaIcon.jsx"
 import {useWindow} from "/src/providers/WindowProvider.jsx"
 import {useScheduler} from "/src/helpers/scheduler.js"
+import PageSkeleton from "/src/components/feedbacks/PageSkeleton.jsx"
 
 const TransitionClasses = {
     HIDDEN: 'section-transition-hidden',
@@ -33,17 +25,17 @@ const TransitionClasses = {
 }
 
 const ARTICLES = {
-    ArticleCards,
-    ArticleContactForm,
     ArticleGrid,
     ArticleInfoBlock,
-    ArticleList,
-    ArticlePortfolio,
-    ArticleResume,
-    ArticleServices,
-    ArticleTestimonials,
-    ArticleThread,
-    ArticleTimeline
+    ArticleCards: lazy(() => import("/src/components/articles/ArticleCards.jsx")),
+    ArticleContactForm: lazy(() => import("/src/components/articles/ArticleContactForm.jsx")),
+    ArticleList: lazy(() => import("/src/components/articles/ArticleList.jsx")),
+    ArticlePortfolio: lazy(() => import("/src/components/articles/ArticlePortfolio.jsx")),
+    ArticleResume: lazy(() => import("/src/components/articles/ArticleResume.jsx")),
+    ArticleServices: lazy(() => import("/src/components/articles/ArticleServices.jsx")),
+    ArticleTestimonials: lazy(() => import("/src/components/articles/ArticleTestimonials.jsx")),
+    ArticleThread: lazy(() => import("/src/components/articles/ArticleThread.jsx")),
+    ArticleTimeline: lazy(() => import("/src/components/articles/ArticleTimeline.jsx"))
 }
 
 const utils = useUtils()
@@ -173,7 +165,9 @@ function SectionContent({articles}) {
                 return (
                     <div className={`article-wrapper ${mtClass}`} key={key}>
                         {Component && (
-                            <Component data={article}/>
+                            <Suspense fallback={<PageSkeleton section/>}>
+                                <Component data={article}/>
+                            </Suspense>
                         )}
 
                         {!Component && (

@@ -2,6 +2,7 @@ import React, { createContext, useContext, useState, useEffect } from 'react'
 import {useData} from "/src/providers/DataProvider.jsx"
 import {useFeedbacks} from "/src/providers/FeedbacksProvider.jsx"
 import {useScheduler} from "/src/helpers/scheduler.js"
+import PageSkeleton from "/src/components/feedbacks/PageSkeleton.jsx"
 
 const GlobalStateContext = createContext(null)
 export const useGlobalState = () => useContext(GlobalStateContext)
@@ -147,6 +148,7 @@ export const GlobalStateProvider = ({children}) => {
             {activeSectionId && (
                 <>{children}</>
             )}
+            {!activeSectionId && <PageSkeleton/>}
         </GlobalStateContext.Provider>
     )
 }

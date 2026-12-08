@@ -1,8 +1,7 @@
-import emailjs from "@emailjs/browser";
-
 const _status = {
     didInit: false,
-    config: null
+    config: null,
+    client: null
 }
 
 /**
@@ -23,8 +22,10 @@ export const useEmails = () => {
         if (!config) {
             config = await loadConfigFromPublic()
         }
+        const {default: emailjs} = await import("@emailjs/browser")
         emailjs.init(config.publicKey)
         _status.config = config
+        _status.client = emailjs
         _status.didInit = true
     }
 
@@ -55,7 +56,7 @@ export const useEmails = () => {
             message: message          // matches message content
         }
         try {
-            const response = await emailjs.send(
+            await _status.client.send(
                 _status.config['serviceId'],
                 _status.config['templateId'],
                 params

@@ -27,9 +27,9 @@
             },
             "items": [
                 {
-                    "value": "devopspyadav@gmail.com",
+                    "value": "pradeepyadav.infra@gmail.com",
                     "links": [
-                        { "href": "mailto:devopspyadav@gmail.com" }
+                        { "href": "mailto:pradeepyadav.infra@gmail.com" }
                     ],
                     "icon": {
                         "fa": "fa-solid fa-envelope"
@@ -39,9 +39,9 @@
                     }
                 },
                 {
-                    "value": "linkedin.com/in/pullpy",
+                    "value": "linkedin.com/in/mysteriouspradeep",
                     "links": [
-                        { "href": "https://linkedin.com/in/pullpy" }
+                        { "href": "https://linkedin.com/in/mysteriouspradeep" }
                     ],
                     "icon": {
                         "fa": "fa-brands fa-linkedin"

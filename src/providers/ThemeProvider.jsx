@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react'
 import {useUtils} from "/src/helpers/utils.js"
 import {useData} from "/src/providers/DataProvider.jsx"
+import PageSkeleton from "/src/components/feedbacks/PageSkeleton.jsx"
 
 const ThemeContext = createContext(null)
 export const useTheme = () => useContext(ThemeContext)
@@ -57,6 +58,7 @@ export const ThemeProvider = ({children}) => {
             {selectedThemeId && (
                 <>{children}</>
             )}
+            {!selectedThemeId && <PageSkeleton/>}
         </ThemeContext.Provider>
     )
 }

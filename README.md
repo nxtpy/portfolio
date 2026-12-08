@@ -85,8 +85,8 @@ const resumeUrl = "/documents/Pradeep.pdf";
 
 ## 📬 **Contact Me**  
 💼 **Portfolio**: [pyadav.xyz](https://pyadav.xyz/)  
-📧 **Email**: [ ](mailto:devopyadav@gmail.com)  
-🔗 **LinkedIn**: [linkedin.com/in/pullpy](https://linkedin.com/in/pullpy)  
+📧 **Email**: [pradeepyadav.infra@gmail.com](mailto:pradeepyadav.infra@gmail.com)
+🔗 **LinkedIn**: [linkedin.com/in/mysteriouspradeep](https://linkedin.com/in/mysteriouspradeep)
 🐙 **GitHub**: [github.com/devopspradeepyadav](https://github.com/devopspradeepyadav)  
 
 ---
@@ -107,4 +107,3 @@ If you like this project, **give it a star ⭐** on GitHub! 🙌
 ✅ Optimize SEO for better visibility 🔍  
 
 ---
-

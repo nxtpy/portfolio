@@ -1,208 +1,78 @@
 {
-    "locales": {
-        "en": {
-            "title": "Certifications",
-            "title_menu": "Achievements",
-            "title_long_prefix": "Here are my",
-            "title_long": "Career **Achievements**"
-        }
-    },
-    "articles": [
+  "locales": {
+    "en": {
+      "title": "Certifications",
+      "title_menu": "Achievements",
+      "title_long_prefix": "Here are my",
+      "title_long": "Career **Achievements**"
+    }
+  },
+  "articles": [
+    {
+      "id": "certifications",
+      "component": "ArticleThread",
+      "config": {},
+      "locales": { "en": { "title": "Certifications" } },
+      "items": [
         {
-            "id": "certifications",
-            "component": "ArticleThread",
-            "config": {},
-            "locales": {
-                "en": { "title": "Certifications" }
-            },
-            "items": [
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "documents/Introduction to the AWS Cloud.pdf"}
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "Introduction to AWS Cloud ",
-                            "info": "Amazon Web Services (AWS)",
-                            "text": "Earned AWS Cloud Practitioner certification, validating knowledge of cloud concepts, security, and architecture.",
-                            "tags": ["AWS", "Cloud Computing", "DevOps"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "documents/DSA Certification Mind Luster.webp"}
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "Fundamentals of Agile Methodology with DevOps Integration",
-                            "info": "L & T EduTech.",
-                            "text": "Completed a certification course on Agile Methodology with DevOps Integration, covering Software development Life Cycle techniques.",
-                            "tags": ["SDLC", "Devops", "Cloud"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2025",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "Backend Development Certification",
-                            "info": "Udemy",
-                            "text": "Completed a certification on backend development, focusing on REST APIs, authentication, and database management.",
-                            "tags": ["Backend", "REST API", "Node.js"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "https://www.hackerrank.com/certificates/b9bfa069c208"}
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "Python Certification",
-                            "info": "HackerRank",
-                            "text": "Achieved a certification in Python, validating proficiency in problem-solving, data structures, and algorithms.",
-                            "tags": ["Python", "Data Structures", "Algorithms"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "documents/DSA Certification Mind Luster.webp"}
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "Data Structures and Algorithms",
-                            "info": "MindLuster",
-                            "text": "Completed a DSA certification course covering sorting algorithms, recursion, and problem-solving techniques.",
-                            "tags": ["DSA", "Algorithms", "Problem-Solving"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "Fundamental AI Concepts",
-                            "info": "Microsoft",
-                            "text": "Earned a certification in AI fundamentals, covering machine learning, neural networks, and AI ethics.",
-                            "tags": ["AI", "Machine Learning", "Neural Networks"]
-                        }
-                    }
-                },
-
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "documents/3xnZEj9kfpoQKW885_Accenture UK_G2G7TpAjDLqALRdnE_1729259524242_completion_certificate.pdf"}
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "Accenture UK - Developer and Technology Job Simulation",
-                            "info": "Forage",
-                            "text": "Earn a job simulation on Developer and Technology at Accenture ",
-                            "tags": ["Accenture", "Developer", "Technology"]
-                        }
-                    }
-                }
-            ]
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "AWS Certified DevOps Engineer – Associate", "info": "Amazon Web Services", "text": "Validated expertise in AWS infrastructure, automation, CI/CD, monitoring, security, and operational best practices.", "tags": ["AWS", "DevOps", "CI/CD"] } }
         },
         {
-            "id": "achievements",
-            "component": "ArticleThread",
-            "config": {},
-            "locales": {
-                "en": { "title": "Achievements" }
-            },
-            "items": [
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "5-Star Rating in Java",
-                            "info": "HackerRank",
-                            "text": "Achieved a 5-star rating in Java on HackerRank, demonstrating advanced problem-solving skills.",
-                            "tags": ["Java", "Problem-Solving", "Competitive Coding"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "200+ DSA Problems Solved",
-                            "info": "LeetCode",
-                            "text": "Solved over 200 Data Structures and Algorithms problems on LeetCode, improving problem-solving ability.",
-                            "tags": ["LeetCode", "DSA", "Coding"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2020",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "School Topper (10th Grade)",
-                            "info": "M.A.B.R. Jha High School, Bihar",
-                            "text": "Secured the top rank in school with an outstanding academic score of 87.2%.",
-                            "tags": ["Academic Excellence", "Top Performer"]
-                        }
-                    }
-                },
-                {
-                    "dates": {
-                        "start": "2024",
-                        "end": null
-                    },
-                    "links": [],
-                    "locales": {
-                        "en": {
-                            "title": "Bronze/Gold Medal – DevOps & AWS",
-                            "info": "AWS Skills Enhancement Program",
-                            "text": "Awarded a medal for outstanding performance in DevOps and AWS Skills Enhancement Program.",
-                            "tags": ["AWS", "DevOps", "Cloud Computing"]
-                        }
-                    }
-                }
-            ]
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "GCP Certified DevOps Engineer – Associate", "info": "Google Cloud", "text": "Validated cloud-native delivery and DevOps engineering skills across Google Cloud Platform.", "tags": ["GCP", "DevOps", "Cloud"] } }
+        },
+        {
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Certified Kubernetes Administrator (CKA)", "info": "Cloud Native Computing Foundation", "text": "Demonstrated hands-on Kubernetes administration, cluster operations, networking, storage, security, and troubleshooting skills.", "tags": ["Kubernetes", "CKA", "Cloud Native"] } }
+        },
+        {
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "HashiCorp Certified: Terraform Associate", "info": "HashiCorp", "text": "Validated Terraform concepts, infrastructure as code workflows, modules, state, and provider usage.", "tags": ["Terraform", "IaC", "HashiCorp"] } }
+        },
+        {
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Docker Certified Associate", "info": "Docker", "text": "Validated knowledge of containerization, image lifecycle, networking, orchestration concepts, and Docker security.", "tags": ["Docker", "Containers", "DevOps"] } }
+        },
+        {
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Jenkins Fundamentals", "info": "Jenkins", "text": "Validated fundamentals of Jenkins pipelines, automation, builds, testing, and continuous delivery.", "tags": ["Jenkins", "CI/CD", "Automation"] } }
+        },
+        {
+          "dates": { "start": "In Progress", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Pursuing CKS and RHCSA", "info": "Cloud Native & Red Hat", "text": "Currently pursuing Kubernetes security and Linux system administration certifications.", "tags": ["CKS", "RHCSA", "Security", "Linux"] } }
         }
-    ]
+      ]
+    },
+    {
+      "id": "achievements",
+      "component": "ArticleThread",
+      "config": {},
+      "locales": { "en": { "title": "Achievements" } },
+      "items": [
+        {
+          "dates": { "start": "2026", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Operating 25+ Production Microservices", "info": "WebReinvent Technologies", "text": "Support a Kubernetes-based eCommerce platform with GitOps delivery, incident troubleshooting, security controls, and workload optimization.", "tags": ["Kubernetes", "Production", "GitOps", "SRE"] } }
+        },
+        {
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Built Multi-Platform DevSecOps Pipelines", "info": "Training and Projects", "text": "Delivered Jenkins, GitLab, and GitHub Actions workflows integrating builds, testing, image signing, policy enforcement, and Kubernetes deployments.", "tags": ["DevSecOps", "CI/CD", "Kyverno", "Cosign"] } }
+        },
+        {
+          "dates": { "start": "2025", "end": null },
+          "links": [],
+          "locales": { "en": { "title": "Implemented Cloud-Native Observability", "info": "Training and Projects", "text": "Built monitoring and tracing workflows with Prometheus, Grafana, OpenTelemetry, Jaeger, Alertmanager, and ELK.", "tags": ["Observability", "OpenTelemetry", "Prometheus", "Grafana"] } }
+        }
+      ]
+    }
+  ]
 }

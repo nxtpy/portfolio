@@ -1,81 +1,63 @@
-import React from "react";
+import "./ArticleResume.scss"
+import React from "react"
+import Article from "/src/components/wrappers/Article.jsx"
+import {useParser} from "/src/helpers/parser.js"
 
-const Resume = () => {
-  const resumeUrl = "/documents/PradeepResumeAug2025.pdf";
+function ArticleResume({ data }) {
+    const parser = useParser()
+    const parsedData = parser.parseArticleData(data)
+    const resume = parser.parseArticleItems(parsedData.items)[0]
 
+    if(!resume?.firstLink?.href)
+        return null
 
-  return (
-    <div
-      style={{
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        justifyContent: "center",
-        padding: "20px",
-        textAlign: "center",
-      }}
-    >
-      {/* <h2
-        style={{
-          fontSize: "24px",
-          fontWeight: "bold",
-          color: "#28a745",
-          marginBottom: "10px",
-        }}
-      >
-        📄 My Resume
-      </h2> */}
+    return (
+        <Article className={`article-resume`} title={parsedData.title}>
+            <div className={`resume-card`}>
+                <div className={`resume-card-details`}>
+                    <div className={`resume-card-icon`} aria-hidden={`true`}>
+                        <i className={resume.faIcon || `fa-solid fa-file-pdf`}/>
+                    </div>
+                    <div>
+                        <h4 className={`resume-card-title`}>{resume.title || `Resume PDF`}</h4>
+                        <p className={`resume-card-description`}>
+                            View my latest resume online or download the PDF for later.
+                        </p>
+                    </div>
+                </div>
+                <div className={`resume-card-actions`}>
+                    <a className={`resume-action resume-action-download`}
+                       href={resume.firstLink.href}
+                       download>
+                        <i className={`fa-solid fa-download`} aria-hidden={`true`}/>
+                        Download PDF
+                    </a>
+                    <a className={`resume-action resume-action-preview`}
+                       href={resume.firstLink.href}
+                       target={`_blank`}
+                       rel={`noopener noreferrer`}>
+                        <i className={`fa-solid fa-arrow-up-right-from-square`} aria-hidden={`true`}/>
+                        Open PDF
+                    </a>
+                </div>
+            </div>
+            <div className={`resume-pdf-preview`}>
+                <h4 className={`resume-pdf-preview-title`}>Resume Preview</h4>
+                <iframe
+                    src={resume.firstLink.href}
+                    title={`Resume PDF preview`}
+                    loading={`lazy`}
+                >
+                    <p>
+                        PDF preview is unavailable in this browser.{" "}
+                        <a href={resume.firstLink.href} target={`_blank`} rel={`noopener noreferrer`}>
+                            Open the resume PDF
+                        </a>
+                    </p>
+                </iframe>
+            </div>
+        </Article>
+    )
+}
 
-      <p style={{ fontSize: "16px", color: "lime", marginBottom: "15px" }}>
-        View or download my latest resume below:
-      </p>
-
-      <div
-        style={{
-          width: "90%",
-          maxWidth: "1000px",
-          height: "700px",
-          border: "1px solid #ddd",
-          boxShadow: "0px 4px 10px rgba(0, 0, 0, 0.1)",
-          borderRadius: "8px",
-          overflow: "hidden",
-        }}
-      >
-        <iframe
-          src={resumeUrl}
-          width="100%"
-          height="100%"
-          style={{ border: "none" }}
-          title="Resume PDF"
-          onError={(e) => (e.target.outerHTML = "<p>Failed to load PDF.</p>")}
-        />
-      </div>
-
-      <a
-        href={resumeUrl}
-        download
-        target="_blank"
-        rel="noopener noreferrer"
-        style={{
-          marginTop: "20px",
-          padding: "10px 20px",
-          backgroundColor: "#28a745",
-          color: "white",
-          textDecoration: "none",
-          borderRadius: "5px",
-          fontSize: "16px",
-          fontWeight: "bold",
-          display: "inline-block",
-          boxShadow: "0px 3px 5px rgba(0, 0, 0, 0.2)",
-          transition: "background-color 0.3s",
-        }}
-        onMouseOver={(e) => (e.target.style.backgroundColor = "#218838")}
-        onMouseOut={(e) => (e.target.style.backgroundColor = "#28a745")}
-      >
-        📥 Download Resume
-      </a>
-    </div>
-  );
-};
-
-export default Resume;
+export default ArticleResume

@@ -1,6 +1,6 @@
 import React, {createContext, useContext, useEffect, useState} from 'react'
 import {useUtils} from "/src/helpers/utils.js"
-import {useEmails} from "/src/helpers/emails.js"
+import PageSkeleton from "/src/components/feedbacks/PageSkeleton.jsx"
 
 const DataContext = createContext(null)
 export const useData = () => useContext(DataContext)
@@ -12,7 +12,6 @@ const Status = {
 
 export const DataProvider = ({children}) => {
     const utils = useUtils()
-    const emails = useEmails()
 
     const [status, setStatus] = useState(Status.NOT_LOADED)
     const [jsonData, setJsonData] = useState({
@@ -24,7 +23,7 @@ export const DataProvider = ({children}) => {
     const [dataValidated, setDataValidated] = useState(false)
 
     useEffect(() => {
-        _load().then(r => {})
+        _load().catch(error => console.error("Error loading portfolio data:", error))
     }, [])
 
     useEffect(() => {
@@ -35,28 +34,29 @@ export const DataProvider = ({children}) => {
             _validate()
         }
 
-        if(jsonData.settings['emailjs']) {
-            emails.init(jsonData.settings['emailjs'])
-        }
     }, [jsonData])
 
     const _load = async () => {
-        const jSettings = await _loadJson("/data/settings.json")
-        const jStrings = await _loadJson("/data/strings.json")
-        const jStructure = await _loadJson("/data/structure.json")
+        const [jSettings, jStrings, jStructure] = await Promise.all([
+            _loadJson("/data/settings.json"),
+            _loadJson("/data/strings.json"),
+            _loadJson("/data/structure.json")
+        ])
 
         const categories = jStructure["categories"]
 
-        const sections = jStructure["sections"]
-        for(const section of sections) {
+        const sections = await Promise.all(jStructure["sections"].map(async section => {
             const category = categories.find(category => category.id === section["categoryId"])
             if(!category) {
                 throw new Error(`[DataProvider] The section with id "${section.id}" has an invalid categoryId "${section["categoryId"]}". There's no such category.`)
             }
 
-            section.category = category
-            section.content = await _loadJson(section["jsonPath"])
-        }
+            return {
+                ...section,
+                category,
+                content: await _loadJson(section["jsonPath"])
+            }
+        }))
 
         const filteredCategories = categories.filter(category => {
             return sections.find(section => section.categoryId === category.id)
@@ -67,7 +67,7 @@ export const DataProvider = ({children}) => {
             settings: jSettings,
             strings: jStrings,
             categories: filteredCategories,
-            sections: jStructure["sections"]
+            sections
         }))
 
         setStatus(Status.LOADED)
@@ -85,6 +85,9 @@ export const DataProvider = ({children}) => {
     const _loadJson = async (path) => {
         const actualPath = utils.resolvePath(path)
         const request = await fetch(actualPath)
+        if(!request.ok) {
+            throw new Error(`[DataProvider] Failed to load "${actualPath}": ${request.status} ${request.statusText}`)
+        }
         return request.json()
     }
 
@@ -110,52 +113,20 @@ export const DataProvider = ({children}) => {
         return jsonData.sections.filter(section => section["categoryId"] === category.id)
     }
 
-    const listImagesForCache = () => {
-        const settings = getSettings()
-        const sections = getSections()
-
-        const images = [
-            utils.resolvePath(settings.profile['logoUrl']),
-            utils.resolvePath(settings.profile['profilePictureUrl'])
-        ]
-
-        //Language Regarding
-        settings['supportedLanguages'].forEach(lang => {
-            images.push(utils.resolvePath(lang['flagUrl']))
-        })
-
-        sections.forEach(section => {
-            if(!section.content || !section.content.articles)
-                return
-
-            section.content.articles.forEach(article => {
-                if(!article.items)
-                    return
-
-                article.items.forEach(item => {
-                    if(!item.icon || !item.icon.img)
-                        return
-
-                    images.push(utils.resolvePath(item.icon.img))
-                })
-            })
-        })
-
-        return images
-    }
-
     return (
         <DataContext.Provider value={{
             getSettings,
             getStrings,
             getSections,
             getCategories,
-            getCategorySections,
-            listImagesForCache
+            getCategorySections
         }}>
             {status === Status.LOADED && dataValidated && (
                 <>{children}</>
             )}
+            {status !== Status.LOADED || !dataValidated ? (
+                <PageSkeleton/>
+            ) : null}
         </DataContext.Provider>
     )
 }

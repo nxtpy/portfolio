@@ -2,6 +2,7 @@ import "./Preloader.scss"
 import React, {useEffect, useState} from 'react'
 import {useUtils} from "/src/helpers/utils.js"
 import {useScheduler} from "/src/helpers/scheduler.js"
+import PageSkeleton from "/src/components/feedbacks/PageSkeleton.jsx"
 
 const Status = {
     ANIMATING: "animating",
@@ -111,6 +112,10 @@ function Preloader({children}) {
 
     return (
         <>
+            {!settings && status === Status.ANIMATING && (
+                <PageSkeleton/>
+            )}
+
             {visible && (
                 <div className={`loader loader-${status === Status.ANIMATING || status === Status.SHOWN ? 'visible' : 'hidden'}`}>
                     <div className={`loader-content text-white`}>

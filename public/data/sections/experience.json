@@ -15,6 +15,78 @@
       "items": [
         {
           "icon": {
+            "img": "images/pictures/webreinvent-logo.gif",
+            "fa": "",
+            "faColors": { "bg": null, "fill": null }
+          },
+          "dates": {
+            "start": "Feb 2026",
+            "end": "Present"
+          },
+          "locales": {
+            "en": {
+              "title": "**DevOps Engineer**",
+              "info": "WebReinvent Technologies Pvt Ltd.",
+              "text": "Operate a production eCommerce platform running 25+ microservices on Kubernetes. Build reliable GitOps releases with **FluxCD** and Helm, maintain GitLab CI/CD pipelines, and troubleshoot web application deployments using logs, metrics, CRDs, and cluster diagnostics. Improve workload performance through resource tuning and apply **DevSecOps and Kubernetes security practices**, including least-privilege RBAC, AWS IAM access controls, NetworkPolicies, and secure secrets management.",
+              "tags": [
+                "AWS",
+                "Kubernetes",
+                "AWS EKS",
+                "FluxCD",
+                "Helm",
+                "GitLab CI/CD",
+                "Web Applications",
+                "Web Servers",
+                "Observability",
+                "DevSecOps",
+                "Least Privilege",
+                "RBAC",
+                "AWS IAM",
+                "NetworkPolicies",
+                "Secrets Management",
+                "SAML",
+                "LDAP"
+              ]
+            }
+          }
+        },
+        {
+          "icon": {
+            "img": "images/pictures/skillfyme-logo.svg",
+            "fa": "",
+            "faColors": { "bg": null, "fill": null }
+          },
+          "dates": {
+            "start": "May 2025",
+            "end": "Feb 2026"
+          },
+          "locales": {
+            "en": {
+              "title": "**DevOps Engineer – Training and Projects**",
+              "info": "Skillfyme",
+              "text": "Delivered hands-on cloud and DevOps projects across **AWS and Google Cloud (GCP)**, provisioning infrastructure with Terraform and Ansible and deploying containerized workloads to Kubernetes on EKS and GKE. Built automated CI/CD pipelines with Jenkins, GitLab CI/CD, and GitHub Actions; enabled GitOps delivery with Helm, Argo CD, and FluxCD; and implemented progressive deployment strategies, Istio mTLS, DevSecOps controls, observability, autoscaling, and Kubernetes cost optimization.",
+              "tags": [
+                "AWS",
+                "GCP",
+                "Google Kubernetes Engine (GKE)",
+                "Amazon EKS",
+                "Terraform",
+                "Ansible",
+                "Jenkins",
+                "GitLab CI/CD",
+                "GitHub Actions",
+                "Argo CD",
+                "Istio",
+                "OpenTelemetry",
+                "Prometheus",
+                "Karpenter",
+                "Kubecost"
+              ]
+            }
+          }
+        },
+        {
+          "icon": {
             "img": "images/pictures/companyadobe.png",
             "fa": "",
             "faColors": { "bg": null, "fill": null }
@@ -25,17 +97,20 @@
           },
           "locales": {
             "en": {
-              "title": "**Sr. Tech Support Escalations (L3) Adobe**",
-              "info": "Teleperformance, Gurgaon",
-              "text": "Advanced technical support for Adobe Creative Cloud products, specializing in troubleshooting complex software issues,Issue resolution ensuring optimal user experience. Collaborated with cross-functional teams(Devlopers, DevOps and Management) to escalate and resolve high-priority cases efficiently, Bug logging on Jira, Alerting critical issue.",
+              "title": "**Senior Technical Support Engineer (L2)**",
+              "info": "Adobe – Third Party Payroll",
+              "text": "Supported Linux production environments for enterprise applications, maintaining high SLA compliance across operating-system, web-server, application, and infrastructure layers. Diagnosed web-server and deployment failures, networking issues, and performance incidents with SSH, logs, system diagnostics, and network tools; completed root-cause analysis and coordinated production remediation with engineering teams.",
               "tags": [
-                "SDLC",
+                "Linux",
+                "Web Servers",
+                "Web Application Support",
+                "Production Support",
+                "RCA",
+                "Networking",
                 "Jira",
-                "Cross-platform Testing",
-                "Application Devlopment",
-                "Monitoring",
-                "Installation & Configuration",
-                "Global Support"
+                "Incident Response",
+                "Patching",
+                "SLA"
               ]
             }
           }
@@ -52,18 +127,21 @@
           },
           "locales": {
             "en": {
-              "title": "**Sr. Representative (British Gas)**",
-              "info": "WNS, Indore",
-              "text": "Provided advanced technical support for British Gas clients, specializing in SAP modules, Salesforce Lightning to resolve complex billing, service, and escalation issues. Collaborated closely with cross-functional engineering teams responsible for provisioning and deploying Smart Meter infrastructure across the UK, ensuring seamless integration and operational efficiency.",
+              "title": "**Senior Technical Representative**",
+              "info": "WNS Global Services",
+              "text": "Provided production support for SAP HANA and Salesforce environments, resolving Linux host, web-application, and service issues through secure SSH diagnostics. Triaged incidents, analyzed system and application logs, validated network connectivity, and coordinated root-cause analysis and fixes with development and infrastructure teams while meeting SLA targets.",
               "tags": [
-                "SAP CRM",
+                "SAP HANA",
                 "Salesforce",
-                "Hub Provisioning",
+                "Linux",
+                "Web Application Support",
+                "Web Servers",
+                "SSH",
+                "RCA",
                 "Escalation Management",
-                "Installation & Configuration",
-                "Monitoring",
-                "IoT Integration",
-                "Application Testing"
+                "Jira",
+                "Incident Response",
+                "Agile"
               ]
             }
           }

@@ -6,7 +6,6 @@ import {useScheduler} from "/src/helpers/scheduler.js"
 
 import { Swiper, SwiperSlide } from 'swiper/react'
 import 'swiper/css'
-import 'swiper/css/effect-coverflow'
 import 'swiper/css/pagination'
 import { Zoom, Pagination } from 'swiper/modules'
 import {useFeedbacks} from "/src/providers/FeedbacksProvider.jsx"

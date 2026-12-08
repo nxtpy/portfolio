@@ -6,313 +6,160 @@
       "title_long": "My **Core Competencies**"
     }
   },
-
   "articles": [
     {
-      "id": "capabilities",
-      "component": "ArticleCards",
-      "config": {},
-      "locales": {}
-    },
-
-    {
-      "id": "cloud_technologies",
+      "id": "cloud",
       "component": "ArticleList",
       "config": {},
-      "locales": {
-        "en": { "title": "Cloud" }
-      },
-
+      "locales": { "en": { "title": "Cloud" } },
       "items": [
         {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-aws",
-            "faColors": { "bg": "#FFD700", "fill": "#111" }
-          },
-          "value": 70,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "AWS Cloud",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-microsoft",
-            "faColors": { "bg": "#0078D4", "fill": "#EEE" }
-          },
-          "value": 60,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Azure",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-google",
-            "faColors": { "bg": "#4285F4", "fill": "#EEE" }
-          },
-          "value": 60,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Google Cloud",
-              "info": null
-            }
-          }
-        }
-      ]
-    },
-
-    {
-      "id": "devops_tools",
-      "component": "ArticleList",
-      "config": {},
-      "locales": {
-        "en": { "title": "DevOps" }
-      },
-
-      "items": [
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-docker",
-            "faColors": { "bg": "#2496ED", "fill": "#EEE" }
-          },
+          "icon": { "img": null, "fa": "fa-brands fa-aws", "faColors": { "bg": "#FF9900", "fill": "#111" } },
           "value": 85,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Docker",
-              "info": null
-            }
-          }
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "AWS", "info": "EKS, EC2, VPC, S3, IAM, ECR, CloudWatch, Auto Scaling, RDS" } }
         },
         {
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-life-ring",
-            "faColors": { "bg": "#326CE5", "fill": "#EEE" }
-          },
+          "icon": { "img": null, "fa": "fa-brands fa-google", "faColors": { "bg": "#4285F4", "fill": "#EEE" } },
           "value": 75,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Kubernetes",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-jenkins",
-            "faColors": { "bg": "#D33833", "fill": "#EEE" }
-          },
-          "value": 75,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Jenkins",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-git",
-            "faColors": { "bg": "#F05032", "fill": "#111" }
-          },
-          "value": 95,
-          "dates": {
-            "start": "2023"
-          },
-          "locales": {
-            "en": {
-              "title": "Git & GitHub",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-cogs",
-            "faColors": { "bg": "#623CE4", "fill": "#EEE" }
-          },
-          "value": 70,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Terraform",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-code-branch",
-            "faColors": { "bg": "#EE0000", "fill": "#EEE" }
-          },
-          "value": 80,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Ansible",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-chart-line",
-            "faColors": { "bg": "#E6522C", "fill": "#EEE" }
-          },
-          "value": 65,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Monitoring",
-              "info": null
-            }
-          }
-        },
-        {
-          "icon": {
-            "img": null,
-            "fa": "fa-brands fa-linux",
-            "faColors": { "bg": "#FCC624", "fill": "#111" }
-          },
-          "value": 90,
-          "dates": {
-            "start": "2023"
-          },
-          "locales": {
-            "en": {
-              "title": "Linux",
-              "info": null
-            }
-          }
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "GCP", "info": "GKE, Cloud Run, Compute Engine, Cloud Storage, Log Explorer" } }
         }
       ]
     },
-
     {
-      "id": "other_skills",
+      "id": "kubernetes",
       "component": "ArticleList",
       "config": {},
-      "locales": {
-        "en": { "title": "Other Skills" }
-      },
-
+      "locales": { "en": { "title": "Kubernetes & Cloud Native" } },
       "items": [
         {
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-code",
-            "faColors": { "bg": "#61DAFB", "fill": "#111" }
-          },
-          "value": 80,
-          "dates": {
-            "start": "2023"
-          },
-          "locales": {
-            "en": {
-              "title": "Development",
-              "info": "HTML5, CSS3, JavaScript, Node, Express, MongoDB - Good understanding of Backend technologies"
-            }
-          }
+          "icon": { "img": null, "fa": "fa-solid fa-dharmachakra", "faColors": { "bg": "#326CE5", "fill": "#EEE" } },
+          "value": 90,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Kubernetes / EKS / GKE", "info": "RBAC, NetworkPolicies, Ingress, Gateway API, HTTPRoutes, CRDs, Secrets" } }
         },
         {
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-chart-line",
-            "faColors": { "bg": "#00C853", "fill": "#EEE" }
-          },
-          "value": 75,
-          "dates": {
-            "start": "2024"
-          },
-          "locales": {
-            "en": {
-              "title": "Trading & Market Analysis",
-              "info": "Technical analysis, chart reading, and market trend analysis"
-            }
-          }
+          "icon": { "img": null, "fa": "fa-solid fa-box", "faColors": { "bg": "#0F1689", "fill": "#EEE" } },
+          "value": 85,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Helm", "info": "Packaging, configuration management, and authentication integrations" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-network-wired", "faColors": { "bg": "#466BB0", "fill": "#EEE" } },
+          "value": 80,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Istio Service Mesh", "info": "mTLS, traffic routing, canary, blue-green, and secure service communication" } }
         }
       ]
     },
-
+    {
+      "id": "devops",
+      "component": "ArticleList",
+      "config": {},
+      "locales": { "en": { "title": "DevOps & Automation" } },
+      "items": [
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-code", "faColors": { "bg": "#623CE4", "fill": "#EEE" } },
+          "value": 85,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Terraform", "info": "Reusable modules, remote state, AWS infrastructure, and multi-environment automation" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-brands fa-jenkins", "faColors": { "bg": "#D33833", "fill": "#EEE" } },
+          "value": 85,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "CI/CD", "info": "Jenkins, GitLab CI/CD, GitHub Actions, Groovy, Docker, Kaniko" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-code-branch", "faColors": { "bg": "#EF7B4D", "fill": "#EEE" } },
+          "value": 85,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "GitOps", "info": "Argo CD and FluxCD for controlled Kubernetes deployments" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-brands fa-docker", "faColors": { "bg": "#2496ED", "fill": "#EEE" } },
+          "value": 85,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Containers", "info": "Docker, Kaniko, image signing, vulnerability scanning, and secure delivery" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-gears", "faColors": { "bg": "#EE0000", "fill": "#EEE" } },
+          "value": 75,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Ansible", "info": "Configuration management and infrastructure automation" } }
+        }
+      ]
+    },
+    {
+      "id": "sre",
+      "component": "ArticleList",
+      "config": {},
+      "locales": { "en": { "title": "SRE, Security & Observability" } },
+      "items": [
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-chart-line", "faColors": { "bg": "#E6522C", "fill": "#EEE" } },
+          "value": 85,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Monitoring", "info": "Prometheus, Grafana, kube-prom-stack, OpenTelemetry, Jaeger, Alertmanager, ELK" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-shield-halved", "faColors": { "bg": "#2F6F44", "fill": "#EEE" } },
+          "value": 80,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "DevSecOps", "info": "SAST, DAST, Cosign, Kyverno, least privilege, mTLS, WAF, and vulnerability scanning" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-sack-dollar", "faColors": { "bg": "#00A86B", "fill": "#EEE" } },
+          "value": 80,
+          "dates": { "start": "2024" },
+          "locales": { "en": { "title": "Reliability & FinOps", "info": "Karpenter, KEDA, autoscaling, Spot Instances, Kubecost, rightsizing, and resource tuning" } }
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "component": "ArticleList",
+      "config": {},
+      "locales": { "en": { "title": "Systems & Agentic AI" } },
+      "items": [
+        {
+          "icon": { "img": null, "fa": "fa-brands fa-linux", "faColors": { "bg": "#FCC624", "fill": "#111" } },
+          "value": 90,
+          "dates": { "start": "2022" },
+          "locales": { "en": { "title": "Linux & Networking", "info": "Ubuntu, RHEL, AlmaLinux, TCPDUMP, DNS, firewalls, VPN, SSL, and Bash" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-brands fa-python", "faColors": { "bg": "#3776AB", "fill": "#EEE" } },
+          "value": 75,
+          "dates": { "start": "2023" },
+          "locales": { "en": { "title": "Python & Automation", "info": "Operational automation, troubleshooting workflows, and scripting" } }
+        },
+        {
+          "icon": { "img": null, "fa": "fa-solid fa-brain", "faColors": { "bg": "#7B61FF", "fill": "#EEE" } },
+          "value": 65,
+          "dates": { "start": "2025" },
+          "locales": { "en": { "title": "Agentic AI & LLMOps", "info": "Working knowledge of Claude, Gemini, and Codex fundamentals, with hands-on agentic AI and basic LLMOps experience" } }
+        }
+      ]
+    },
     {
       "id": "languages",
       "component": "ArticleList",
       "config": {},
-      "locales": {
-        "en": { "title": "Languages" },
-        "hi": { "title": "भाषा" }
-      },
-
+      "locales": { "en": { "title": "Languages" } },
       "items": [
         {
-          "icon": {
-            "img": "images/flags/en.png",
-            "fa": null,
-            "faColors": { "bg": null, "fill": null }
-          },
+          "icon": { "img": "images/flags/en.png", "fa": null, "faColors": { "bg": null, "fill": null } },
           "value": null,
           "dates": { "start": null },
-          "locales": {
-            "en": {
-              "title": "English",
-              "info": "Advanced Level, can communicate with confidence and have excellent communication and writing.",
-              "tags": ["medium"]
-            }
-          }
+          "locales": { "en": { "title": "English", "info": "Advanced professional communication", "tags": ["Advanced"] } }
         },
         {
-          "icon": {
-            "img": "images/flags/hi.jpg",
-            "fa": null,
-            "faColors": { "bg": null, "fill": null }
-          },
+          "icon": { "img": "images/flags/hi.jpg", "fa": null, "faColors": { "bg": null, "fill": null } },
           "value": null,
           "dates": { "start": null },
-          "locales": {
-            "en": {
-              "title": "Hindi",
-              "info": "Expert speaker with excellent communication and writing skills; Mother tongue.",
-              "tags": ["Expert"]
-            }
-          }
+          "locales": { "en": { "title": "Hindi", "info": "Native language", "tags": ["Native"] } }
         }
       ]
     }

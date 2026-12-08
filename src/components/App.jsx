@@ -1,28 +1,22 @@
 import "/src/styles/app.scss"
-import React, {useEffect, useState} from 'react'
-import {useData} from "/src/providers/DataProvider.jsx"
+import React, {lazy, Suspense} from 'react'
 import Portfolio from "/src/components/Portfolio.jsx"
-import Resume from "/src/components/Resume.jsx"
-import {AnimatedCursor} from "/src/components/feedbacks/AnimatedCursor"
 import ActivitySpinner from "/src/components/feedbacks/ActivitySpinner.jsx"
-import ImageCache from "/src/components/generic/ImageCache.jsx"
-import YoutubeModal from "/src/components/modals/YoutubeModal.jsx"
-import GalleryModal from "/src/components/modals/GalleryModal.jsx"
-import Notifications from "/src/components/feedbacks/Notifications.jsx"
-import ConfirmationWindow from "/src/components/modals/ConfirmationWindow.jsx"
 import {useFeedbacks} from "/src/providers/FeedbacksProvider.jsx"
 
+const YoutubeModal = lazy(() => import("/src/components/modals/YoutubeModal.jsx"))
+const GalleryModal = lazy(() => import("/src/components/modals/GalleryModal.jsx"))
+const Notifications = lazy(() => import("/src/components/feedbacks/Notifications.jsx"))
+const ConfirmationWindow = lazy(() => import("/src/components/modals/ConfirmationWindow.jsx"))
+const AnimatedCursor = lazy(() => import("/src/components/feedbacks/AnimatedCursor.jsx").then(module => ({
+    default: module.AnimatedCursor
+})))
+
 function App() {
-    const {listImagesForCache} = useData()
-
-    const imageList = listImagesForCache()
-
     return (
         <div className={`app-wrapper`}>
             <AppFeedbacks/>
-            <ImageCache urls={imageList}/>
             <Portfolio/>
-            <Resume/>
         </div>
     )
 }
@@ -56,29 +50,31 @@ function AppFeedbacks() {
             )}
 
             {isAnimatedCursorEnabled() && (
-                <AnimatedCursor enabled={animatedCursorEnabled}
-                                active={animatedCursorActive}
-                                modalOpen={modalOpen}/>
+                <Suspense fallback={null}>
+                    <AnimatedCursor enabled={animatedCursorEnabled}
+                                    active={animatedCursorActive}
+                                    modalOpen={modalOpen}/>
+                </Suspense>
             )}
 
-            {displayingNotification && (
-                <Notifications displayingNotification={displayingNotification}
-                               killNotification={killNotification}/>
-            )}
-
-
-            <YoutubeModal   displayingYoutubeVideo={displayingYoutubeVideo}
-                            hideYoutubeVideo={hideYoutubeVideo}/>
-
-
-
-            <GalleryModal   displayingGallery={displayingGallery}
-                            hideGallery={hideGallery}/>
-
-
-
-            <ConfirmationWindow pendingConfirmation={pendingConfirmation}
-                                hideConfirmationDialog={hideConfirmationDialog}/>
+            <Suspense fallback={null}>
+                {displayingNotification && (
+                    <Notifications displayingNotification={displayingNotification}
+                                   killNotification={killNotification}/>
+                )}
+                {displayingYoutubeVideo && (
+                    <YoutubeModal displayingYoutubeVideo={displayingYoutubeVideo}
+                                  hideYoutubeVideo={hideYoutubeVideo}/>
+                )}
+                {displayingGallery && (
+                    <GalleryModal displayingGallery={displayingGallery}
+                                  hideGallery={hideGallery}/>
+                )}
+                {pendingConfirmation && (
+                    <ConfirmationWindow pendingConfirmation={pendingConfirmation}
+                                        hideConfirmationDialog={hideConfirmationDialog}/>
+                )}
+            </Suspense>
         </>
     )
 }

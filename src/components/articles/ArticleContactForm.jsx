@@ -10,6 +10,7 @@ import {useEmails} from "/src/helpers/emails.js"
 import StatusMessage from "/src/components/generic/StatusMessage.jsx"
 import {useTheme} from "/src/providers/ThemeProvider.jsx"
 import {useFeedbacks} from "/src/providers/FeedbacksProvider.jsx"
+import {useData} from "/src/providers/DataProvider.jsx"
 
 function ArticleContactForm({ data }) {
     const parser = useParser()
@@ -17,6 +18,7 @@ function ArticleContactForm({ data }) {
     const {showActivitySpinner, hideActivitySpinner, displayNotification} = useFeedbacks()
     const {getString} = useLanguage()
     const {getSelectedTheme} = useTheme()
+    const {getSettings} = useData()
 
     const [name, setName] = useState('')
     const [email, setEmail] = useState('')
@@ -29,6 +31,12 @@ function ArticleContactForm({ data }) {
     useEffect(() => {
         _resetForm()
     }, [getSelectedTheme()])
+
+    useEffect(() => {
+        emails.init(getSettings().emailjs).catch(error => {
+            console.error("Error initializing contact form:", error)
+        })
+    }, [])
 
     const _resetForm = () => {
         const form = document.getElementById('contact-form')

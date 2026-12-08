@@ -1,9 +1,10 @@
 {
     "locales": {
         "en": {
+            "title": "Resume",
             "title_menu": "Resume",
             "title_long_prefix": "Check out my",
-            "title_long": "**Resume**"
+            "title_long": "Resume"
         }
     },
     "articles": [
@@ -24,7 +25,7 @@
                     "links": [
                         {
                             "faIcon": "fa-solid fa-download",
-                            "href": "/documents/Pradeep_Yadav_Resume.pdf",
+                            "href": "/documents/PradeepResumeAug2025.pdf",
                             "target": "_blank"
                         }
                     ],

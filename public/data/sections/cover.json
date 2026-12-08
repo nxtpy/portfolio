@@ -33,7 +33,7 @@
        
         {
           "value": "E-mail",
-          "links": [{ "href": "mailto:devopspyadav@gmail.com" }],
+          "links": [{ "href": "mailto:pradeepyadav.infra@gmail.com" }],
           "icon": {
             "img": null,
             "fa": "fa-solid fa-envelope",
@@ -49,11 +49,10 @@
             "faColors": { "bg": null, "fill": null }
           }
         },
-
         {
           "value": "LinkedIn",
           "links": [
-            { "href": "https://www.linkedin.com/in/pullpy/" }
+            { "href": "https://www.linkedin.com/in/mysteriouspradeep/" }
           ],
           "icon": {
             "img": null,
@@ -93,7 +92,7 @@
           },
           "locales": {
             "en": {
-              "text": "<p>I’m a <b>DevOps Engineer & Full-Stack Developer</b> with hands-on experience in <b>containerization, cloud automation, CI/CD, Kubernetes, Terraform, and observability</b>. I build scalable infrastructure and deploy modern web applications.</p><p>At some intervals work with <b>React</b> and <b>Node.js</b> for full-stack projects and enjoy automating workflows to improve reliability and developer velocity.</p><p>Outside of work, I enjoy continuous learning and exploring new technologies, exploring AI and emerging trends and love solving challenging problems.</p>"
+              "text": "<p>I’m a <b>DevOps & SRE Engineer</b> with 3+ years of experience across <b>AWS, GCP, Kubernetes, Terraform, CI/CD, GitOps, DevSecOps, and production operations</b>. I support cloud-native platforms, automate deployments, and improve reliability, observability, and infrastructure security.</p><p>I have hands-on experience operating 25+ microservices on Kubernetes, working with <b>EKS, Helm, Istio, Prometheus, Grafana, OpenTelemetry, Argo CD, FluxCD, and GitLab CI/CD</b>. I also build cost-conscious infrastructure and automate operational workflows with Python and Bash.</p><p>I have good working knowledge of <b>Claude, Gemini, and Codex</b>, agentic AI workflows, and a growing understanding of LLMOps.</p>"
             }
           }
         }

@@ -1,5 +1,6 @@
 import React, {createContext, useContext, useEffect, useState} from 'react'
 import {useData} from "/src/providers/DataProvider.jsx"
+import PageSkeleton from "/src/components/feedbacks/PageSkeleton.jsx"
 
 const LanguageContext = createContext(null)
 export const useLanguage = () => useContext(LanguageContext)
@@ -86,6 +87,7 @@ export const LanguageProvider = ({children}) => {
             {selectedLanguageId && (
                 <>{children}</>
             )}
+            {!selectedLanguageId && <PageSkeleton/>}
         </LanguageContext.Provider>
     )
 }
